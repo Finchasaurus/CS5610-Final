@@ -1,0 +1,62 @@
+# Blender 5.0.1 MTL File: 'None'
+# www.blender.org
+
+newmtl M_Extnd16_Character16001_BodyFur_Inst
+Ns 250.000000
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd T_Extnd16_Character16001_fur_L_Bc.png
+map_d T_Extnd16_Character16001_fur_L_Bc.png
+
+newmtl M_Extnd16_Character16001_Brow_L_Inst
+Ns 250.000000
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd T_Extnd16_Character16001_body_L_Bc.png
+map_d T_Extnd16_Character16001_body_L_Bc.png
+
+newmtl M_Extnd16_Character16001_Eye_L_Inst
+Ns 250.000000
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd T_Extnd16_Character16001_eye_Bc.png
+map_d T_Extnd16_Character16001_eye_Bc.png
+
+newmtl M_Extnd16_Character16001_Eye_R_Inst
+Ns 250.000000
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd T_Extnd16_Character16001_eye_Bc.png
+map_d T_Extnd16_Character16001_eye_Bc.png
+
+newmtl M_Extnd16_Character16001_Fur_L_Inst
+Ns 250.000000
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd T_Extnd16_Character16001_body_L_Bc.png
+map_d T_Extnd16_Character16001_body_L_Bc.png
+
+newmtl M_Extnd16_Character16001_Wing_L_Inst
+Ns 250.000000
+Ka 0.100000 0.100000 0.100000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 3
+map_Kd T_Extnd16_Character16001_body_L_Bc.png
+map_d T_Extnd16_Character16001_body_L_Bc.png

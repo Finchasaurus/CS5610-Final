@@ -1,0 +1,76 @@
+# Blender 5.0.1 MTL File: 'None'
+# www.blender.org
+
+newmtl B_Swords_withoutanimation1:02_-_Default
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl B_Swords_withoutanimation:02_-_Default
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Material_#25
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 2b_suit_dif.png
+map_Bump -bm 1.000000 2b_suit_nrm.png
+
+newmtl Material_#26
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd 2b_head_dif.png
+map_Bump -bm 1.000000 2b_head_nrm.png
+
+newmtl Material_#27
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd 2b_hair1_dif.png
+map_d 2b_hair1_dif.png
+map_Bump -bm 1.000000 2b_hair1_nrm.png
+
+newmtl Material_#28
+Ns 20.000006
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd 2b_hair2_dif.png
+map_d 2b_hair2_dif.png
+map_Bump -bm 1.000000 2b_hair2_nrm.png
+
+newmtl blinn1
+Ns 63.117920
+Ka 1.000000 1.000000 1.000000
+Kd 0.063000 0.063000 0.063000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
